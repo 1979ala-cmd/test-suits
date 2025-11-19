@@ -1,0 +1,42 @@
+# Testing Framework
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-timeout==2.2.0
+pytest-xdist==3.5.0
+
+# HTTP Clients
+httpx==0.26.0
+aiohttp==3.9.1
+requests==2.31.0
+
+# FastAPI Testing
+fastapi==0.109.0
+starlette==0.35.1
+
+# Data Generation
+faker==22.0.0
+
+# Image Processing (for OCR tests)
+Pillow==10.2.0
+
+# Async Support
+asyncio==3.4.3
+aiofiles==23.2.1
+
+# Mocking
+responses==0.24.1
+
+# Database Testing
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+
+# Utilities
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Optional: Coverage reporting
+coverage[toml]==7.4.0
